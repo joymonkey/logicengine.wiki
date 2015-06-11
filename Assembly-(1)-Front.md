@@ -29,7 +29,7 @@ Place a 1/8" spacer on each screw, then attach the LED board so that the three I
 
 Then stack one 1/8" spacer and one 3/4" spacer onto each screw. Ensuring that you have the outer bezel positioned the correct way out, drive the two screws into the bezels brass inserts.<br>Note: Optionally, to keep the assembly as compact as possible you can use only the 3/4" spacer between the bezels (no 1/8" spacers) and 35mm screws. This makes positioning fibers a little trickier.
 
-![oo](https://lh4.googleusercontent.com/-Z_ehUj8IfkQ/Us6R84SdHJI/AAAAAAABxeY/7La_YN8uUYc/w240/IMAG1799.jpg)
+![](https://lh3.googleusercontent.com/-G6kwAwLe9eY/VBzyhCr2-MI/AAAAAAACT0Q/IyC44d7opmY/s360/IMAG0626.jpg) ![oo](https://lh4.googleusercontent.com/-Z_ehUj8IfkQ/Us6R84SdHJI/AAAAAAABxeY/7La_YN8uUYc/w274/IMAG1799.jpg)
 
 #Fiber-Optic Placement
 
