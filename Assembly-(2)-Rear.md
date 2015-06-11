@@ -26,8 +26,3 @@ The outer-most fibers shown in blue and pink will be the trickiest to position, 
 <img src="https://rseries-open-control.googlecode.com/svn/trunk/Media/Misc/LEwiki/RLD-Pattern-Numbered_th.png"/></a>
 
 If after assembly you find that the middle of the RLD is bowed out, don't panic! Loosen the two spacer screws a few turns and the bowing should subside slightly. When mounting the assembly to your logic surrounds the bowing should disappear.
-
-#Piggybacking the AVR Board
-To keep things compact you might want to mount the AVR board to the back of the LED board instead of having it connected by the 3-wire cable. To do this you'll need to replace the spacer screws with something a little longer. On the Front Master you'll replace the 35mm screws with 40mm screws. On the Rear you'll replace the 35mm screw beside the IN pins with a 40mm one.
-
-To ensure that the fiber-optics don't come out of place during this procedure, wrap some masking tape tightly around the assembly *BEFORE YOU REMOVE ANY SCREWS*. With the screws removed, attach the AVR board. The LED board's 3 pins should fit securely through the back of the AVR board and into its wacky socket. Screw in the 40mm screw next to the 3 pins first, putting the spacers back in place as you do so. For the opposite screw you will want to use one of the 1/8" spacers or some washers between the AVR and LED board to keep the boards roughly parallel. Additional washers may be needed to ensure the screw doesn't. Now remove the masking tape and you're good to go!
