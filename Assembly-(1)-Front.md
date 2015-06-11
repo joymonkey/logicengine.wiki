@@ -1,7 +1,12 @@
 #Front Master
 This is the upper front logic and connects directly to the AVR Board. The LED board has two sets of 3 pins; one set labeled *IN* and another labeled *OUT*. We piggyback the AVR Board directly to the back of the LED board using those IN pins.
 
-*Hardware Required:*
+*Parts & Hardware Required:*
+ * (1) AVR board (the one without the yellow jumper)
+ * (1) Front LED board (the one with side "OUT" pins)
+ * (1) Front Inner Screen (to be lightly sanded)
+ * (1) Front Inner Bezel
+ * (1) Front Outer Bezel
  * (2) 40mm M3 screws
  * (2) 3/4" spacers
  * (2) 1/8" spacers
@@ -43,5 +48,20 @@ Use a sharp flush-cutter to trim the fiber-optic cable bundle as close to the ou
 Continue this procedure until fiber-optic cable has been placed in all holes of the bezel.
 
 #Front Slave
-This is the lower front logic display. Assembly procedure is identical to the upper front logic. Once assembled, the Front Slave is connected to the Front Master using the short 3-wire jumper cable as shown here (click for larger image)...
+This is the lower front logic display. Assembly procedure is very similar to the upper front logic. The main difference is that the slave does not have the AVR board piggybacked.
+
+*Parts & Hardware Required:*
+ * (1) Front LED board (the one without side pins)
+ * (1) Front Inner Screen (to be lightly sanded)
+ * (1) Front Inner Bezel
+ * (1) Front Outer Bezel
+ * (2) 35mm M3 screws
+ * (2) 3/4" spacers
+ * (2) 1/8" spacers
+ * (6) washers
+ * (2) M3 threaded brass inserts
+
+Assemble following the same procedure as the Front Master. When it comes to placing the spacers on the 35mm screws, you may want to add two washers to each screw so each screw gets a 3/4" spacer, 1/8" spacer and two washers. This will help when the time comes to mount everything in your dome - the differing spacer length prevents the two LED boards from pushing into each other.
+
+Once assembled, the Front Slave is connected to the Front Master using the short 3-wire jumper cable as shown here (click for larger image)...
 <a href="https://rseries-open-control.googlecode.com/svn/trunk/Media/Misc/LEwiki/fld-connections.png"><img src="https://rseries-open-control.googlecode.com/svn/trunk/Media/Misc/LEwiki/fld-connections_th.png"/></a>
