@@ -22,7 +22,7 @@ Put plastic washers on both 40mm screws and position the screws through the AVR 
 Place a 1/8" spacer on each screw, then attach the LED board so that the three IN pins insert into the back of the AVR board.
 ![](https://lh3.googleusercontent.com/-YeUYPoIqqSQ/VBzyhFLwQjI/AAAAAAACT0I/-TznAty9GHY/s360/IMAG0617.jpg) ![](https://lh3.googleusercontent.com/-A2eTCDpj0eU/VBzyhJOAyXI/AAAAAAACT0I/R7_Rm207hXM/s360/IMAG0620.jpg)
 
- Then stack two washers, one 1/8" spacer and one 3/4" spacer onto each screw. Ensuring that you have the outer bezel positioned the correct way up, drive the two screws into the bezels brass inserts. Once secured, ensure that the screws don't protrude beyond the front surface of the bezel - if they do unscrew them and add a washer or two to the spacers.<br>Note: Optionally, to keep the assembly as compact as possible you can use only the 3/4" spacer between the bezels (no 1/8" spacers) and 35mm screws. This makes positioning fibers a little trickier.
+Then stack one 1/8" spacer and one 3/4" spacer onto each screw. Ensuring that you have the outer bezel positioned the correct way out, drive the two screws into the bezels brass inserts.<br>Note: Optionally, to keep the assembly as compact as possible you can use only the 3/4" spacer between the bezels (no 1/8" spacers) and 35mm screws. This makes positioning fibers a little trickier.
 
 ![oo](https://lh4.googleusercontent.com/-Z_ehUj8IfkQ/Us6R84SdHJI/AAAAAAABxeY/7La_YN8uUYc/w240/IMAG1799.jpg)
 
