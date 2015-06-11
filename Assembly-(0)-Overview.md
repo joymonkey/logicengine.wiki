@@ -1,4 +1,3 @@
-#Assembly Overview
 The circuit boards come fully assembled, but you'll need to spend a little time putting them together with the fiber optics before they're ready to be installed in your dome. Assembly is simple, but can take a little time so set an evening aside to get everything together. The general procedure is...
 
  * Inner screen, inner bezel and outer bezel are attached to the LED boards using screws and spacers.
