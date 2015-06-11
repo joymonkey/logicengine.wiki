@@ -56,10 +56,12 @@ This is the lower front logic display. Assembly procedure is very similar to the
  * (1) Front Inner Bezel
  * (1) Front Outer Bezel
  * (2) 35mm M3 screws
- * (2) 3/4" spacers
- * (2) 1/8" spacers
- * (6) washers
+ * (2) 3/4" spacers 
+ * (2) washers
  * (2) M3 threaded brass inserts
+ * For Kits Earlier Than Sept 2014 (purple/white PCBs) : (2) 1/8" spacers
+ * For Sept 2014 Kits (black/yellow C3PO on back) : (2) 1/8" spacers , (4) extra washers
+ * For June 2015 Kits & Newer (black/white C3PO on back) : (2) 0.22" spacers
 
 Assemble following the same procedure as the Front Master. When it comes to placing the spacers on the 35mm screws, you may want to add two washers to each screw so each screw gets a 3/4" spacer, 1/8" spacer and two washers. This will help when the time comes to mount everything in your dome - the differing spacer length prevents the two LED boards from pushing into each other.
 
