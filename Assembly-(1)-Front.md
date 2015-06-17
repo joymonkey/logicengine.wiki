@@ -65,5 +65,6 @@ This is the lower front logic display. Assembly procedure is very similar to the
 Assemble following the same procedure as the Front Master.
 When it comes to placing the spacers on the 35mm screws, you may want to add two washers to each screw so each screw gets a 3/4" spacer, 1/8" spacer and two washers. This will help when the time comes to mount everything in your dome - the differing spacer length prevents the two LED boards from pushing into each other. This is particularly helpful with the Sept 2014 kits, where the LED boards were a hair bigger than they should have been (my bad!).
 
-Once assembled, the Front Slave is connected to the Front Master using the short 3-wire jumper cable as shown here (click for larger image)...
-<a href="https://rseries-open-control.googlecode.com/svn/trunk/Media/Misc/LEwiki/fld-connections.png"><img src="https://rseries-open-control.googlecode.com/svn/trunk/Media/Misc/LEwiki/fld-connections_th.png"/></a>
+Once assembled, the Front Slave is connected to the Front Master using the short 3-wire jumper cable as shown here...
+
+![](https://lh3.googleusercontent.com/-DepatTZq6xY/VYH0mQOy4dI/AAAAAAACq-E/Wjid-pgK3xY/w600/fld-connections.png)
