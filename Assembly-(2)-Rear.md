@@ -1,15 +1,24 @@
 ![](https://lh3.googleusercontent.com/-Zi_KUZ6ilPw/VBzyhCag-CI/AAAAAAACT08/8DfxYK9Gips/w600/IMAG0637.jpg)
 
-The plastics for the rear are assembled similarly to the fronts. You'll notice that the center of the rear 'inner bezel' has a hexagonal cutout; this is for placing a hex nut. Use the 16mm screw (with a plastic washer) to secure the center mounting hole of the LED board to the hex nut.
+The plastics for the rear are assembled similarly to the fronts. You'll notice that the center of the rear 'inner bezel' has a hexagonal cutout; this is for placing a hex nut. Use the 16mm or 20mm screw (with a plastic washer) to secure the center mounting hole of the LED board to the hex nut.
 
-![](https://lh3.googleusercontent.com/-eseKbSaw3PE/VBzyhDLkX6I/AAAAAAACT0I/LqBOZhwGfu0/w300/IMAG0638.jpg)
-![](https://lh3.googleusercontent.com/-SjZZX2FFrW0/VBzyhNf7iII/AAAAAAACT0I/2S6zCV2gsXE/w300/IMAG0640.jpg)
+Attach the AVR board to the back of the LED board using one 20mm (or 16mm with older kits) and one 45mm screw (use a washer on each screw and an 1/8" spacer between the boards on each screw). Also, put a washer and hex nut on the end of the 20mm screw to hold the inner bezel tight against the rest of the assembly (this isn't shown in these photos).
+
+![](https://lh3.googleusercontent.com/-uUQtMu2U4ic/VBzyhEYaiaI/AAAAAAACT0I/F4ciaoZ5KyU/w300/IMAG0644.jpg)
 ![](https://lh3.googleusercontent.com/-V8LLzV8NCqk/VBzyhNFPkBI/AAAAAAACT0I/Df_xRqcqhcg/w300/IMAG0642.jpg)
+![](https://lh3.googleusercontent.com/-eseKbSaw3PE/VBzyhDLkX6I/AAAAAAACT0I/LqBOZhwGfu0/w300/IMAG0638.jpg)
+
+Sand the 'inner screen', then press-fit the brass inserts into the inner bezel. Place the inner screen (sanded), then the inner bezel (with brass inserts) onto the LED board, then add a 40mm screw. Place two 1/8" spacers and one 3/4" spacer onto the 40mm and 45mm screws (spacers go on top of the inner bezel)...
+
 ![](https://lh3.googleusercontent.com/-zoMFsA8v8MM/VBzyhPfhy_I/AAAAAAACT0I/aN1XJN-Hibs/w300/IMAG0648.jpg)
 ![](https://lh3.googleusercontent.com/-t9CgmIu3vko/VBzyhBPmUWI/AAAAAAACT0I/OPemfp9GB-Q/w300/IMAG0649.jpg)
+
+Press-fit two brass inserts into the black outer bezel and attach it to the ends of the two long screws...
+
 ![](https://lh3.googleusercontent.com/-KXndfl3cUTY/VBzyhAY11-I/AAAAAAACT0I/baDK9rxrTEY/w300/IMAG0647.jpg)
 ![](https://lh3.googleusercontent.com/-pKv0xzffZ3k/VBzyhEutKeI/AAAAAAACT0I/jok_EwgAWpo/w300/IMAG0650.jpg)
-![](https://lh3.googleusercontent.com/-e8FUHiLsLUE/VBzyhNdbAeI/AAAAAAACq6w/_ipdvKFID2I/w300/IMAG0652.jpg)
+
+To help prevent the plastics from bowing while assembling the fiber-optics, insert two 35mm screws through the center mounting holes of the outer bezel, and into the brass inserts of the inner bezel. 
 
 ![](https://lh3.googleusercontent.com/-qiTl0cXQwpI/VBzyhAZxcjI/AAAAAAACT0I/fISF0kguLtI/w600/IMAG0654.jpg)
 
