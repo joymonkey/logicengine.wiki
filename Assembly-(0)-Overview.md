@@ -9,9 +9,7 @@ The circuit boards come fully assembled, but you'll need to spend a little time 
 
 *!* Never connect or disconnect LED boards from the AVR boards while powered; doing so can kill LEDs!
 
-*!* The plastic bezels are laser-cut and holes have a slight taper. This results in the openings of the "fiber holes" being slightly larger in diameter on one side. When assembling the bezels & screens these larger openings should face outward to make inserting the fiber-optic cable simpler. Bezels are _NOT symmetric_, so double check that you have them oriented the correct way up and correct way out.
-
-*!* The screws used to space the outer bezel away from the inner bezel should not protrude much beyond the outer bezel. If you find that the end of your screws do poke out beyond the plastic of the outer bezel, dis-assemble and add some washers to increase spacing before you start placing any fiber-optics. If left protruding these screws can clash with the mounting hardware of the rear logic surround in the dome and cause you headaches down the line.
+*!* The plastic bezels are laser-cut and holes have a slight taper. This results in the openings of the "fiber holes" being slightly larger in diameter on one side. When assembling the bezels & screens these larger openings should face outward to make inserting the fiber-optic cable simpler.
 
 *!* Mounting the AVR board to the back of an LED board can create a short if not done carefully. To be safe, trim down the back of the soldered Teeces pins so they're almost flush with the PCB surface, then cover them with a small piece of electrical tape. You may want to do the same with the OUT pins of the LED boards as an extra precaution.
 </font>
