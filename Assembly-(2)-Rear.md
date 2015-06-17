@@ -1,13 +1,13 @@
 ![](https://lh3.googleusercontent.com/-Zi_KUZ6ilPw/VBzyhCag-CI/AAAAAAACT08/8DfxYK9Gips/w600/IMAG0637.jpg)
 
 The plastics for the rear are assembled similarly to the fronts.
-Attach the AVR board to the back of the LED board using one 20mm (or 16mm with older kits) and one 45mm screw (use a washer on each screw and an 1/8" spacer between the boards on each screw). Also, put a washer and hex nut on the end of the 20mm screw to hold the inner bezel tight against the rest of the assembly (this isn't shown in these photos).
+Attach the AVR board to the back of the LED board using one 20mm (or 16mm with older kits) and one 45mm screw (use a washer on each screw and an 1/8" spacer between the boards on each screw).
 
 ![](https://lh3.googleusercontent.com/-uUQtMu2U4ic/VBzyhEYaiaI/AAAAAAACT0I/F4ciaoZ5KyU/w300/IMAG0644.jpg)
 ![](https://lh3.googleusercontent.com/-V8LLzV8NCqk/VBzyhNFPkBI/AAAAAAACT0I/Df_xRqcqhcg/w300/IMAG0642.jpg)
 ![](https://lh3.googleusercontent.com/-eseKbSaw3PE/VBzyhDLkX6I/AAAAAAACT0I/LqBOZhwGfu0/w300/IMAG0638.jpg)
 
-Sand the 'inner screen', then press-fit the brass inserts into the inner bezel. Place the inner screen (sanded), then the inner bezel (with brass inserts) onto the LED board, then add a 40mm screw. Place two 1/8" spacers and one 3/4" spacer onto the 40mm and 45mm screws (spacers go on top of the inner bezel)...
+Sand the 'inner screen', then press-fit the brass inserts into the inner bezel. Place the inner screen (sanded), then the inner bezel (with brass inserts) onto the LED board. Also, put a washer and hex nut on the end of the 20mm screw to hold the inner bezel tight against the rest of the assembly (this isn't shown in these photos). Then add a 40mm screw with washer to the third mounting hole. Place two 1/8" spacers and one 3/4" spacer onto the 40mm and 45mm screws (spacers go on top of the inner bezel)...
 
 ![](https://lh3.googleusercontent.com/-zoMFsA8v8MM/VBzyhPfhy_I/AAAAAAACT0I/aN1XJN-Hibs/w300/IMAG0648.jpg)
 ![](https://lh3.googleusercontent.com/-t9CgmIu3vko/VBzyhBPmUWI/AAAAAAACT0I/OPemfp9GB-Q/w300/IMAG0649.jpg)
