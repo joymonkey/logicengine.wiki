@@ -21,7 +21,7 @@ Line up all the plastic parts with the LED PCB (the one with two sets of pins) t
 
 Determine which side of the outer bezel will face out; we'll call this the front surface. Remove any paper liner from the front surface (handy tip- if teeny pieces of paper remain between the holes you can use some masking tape to pull it up). Press the two brass inserts into their holes with some light force - a pliers may be used to squeeze them into place.<br>
 
-![Original Kits!](https://lh3.googleusercontent.com/-lSwxLmfYTJs/Ust0pwu70ZI/AAAAAAABxVE/lgt9h2CPcmM/w302/IMAG1748.jpg) ![September 2014 Kits and newer](https://lh3.googleusercontent.com/--HJlvy55QUg/VBzyhGfwT-I/AAAAAAACT0I/MSSNXBRk3E4/s400/IMAG0616.jpg)<br/>Note that threaded inserts from the first run (left photo) did not have a flange. Kits from Sept 2014 on use threaded inserts with a flange (right photo) to prevent the insert from slipping.
+![Original Kits!](https://lh3.googleusercontent.com/-lSwxLmfYTJs/Ust0pwu70ZI/AAAAAAABxVE/lgt9h2CPcmM/w302/IMAG1748.jpg)![September 2014 Kits and newer](https://lh3.googleusercontent.com/--HJlvy55QUg/VBzyhGfwT-I/AAAAAAACT0I/MSSNXBRk3E4/s400/IMAG0616.jpg)<br/>Note that threaded inserts from the first run (left photo) did not have a flange. Kits from Sept 2014 on use threaded inserts with a flange (right photo) to prevent the insert from slipping.
 
 Put plastic washers on both 40mm screws and position the screws through the AVR PCB, inner screen and inner bezel.
 Place a 1/8" spacer on each screw, then attach the LED board so that the three IN pins insert into the back of the AVR board.
