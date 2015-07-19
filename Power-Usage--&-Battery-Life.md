@@ -2,7 +2,7 @@ The LEDs used in the logics are WS2812B's. These are super-bright RGB LEDs with 
 
 A typical 12V SLA battery will run at 13.8V when fully charged. Using a bench top power supply set at 13.8V I tested an RLD board to get an idea of how much current the logics consume. I also tested with a 5V supply to get an idea of what the regulator module needs to output. Note that I don't ever recommend setting LED brightness to over 75%; even 50% is plenty bright. Going over 75% is pretty blinding, washes out colors and eats batteries like crazy. That said, here are my results...
 
-LEDs | Pattern | Brightness | Current | 12V 1Ah Battery  | 12V Note | 5V Note
+LEDs | Pattern | Bright | Current @ 13.8V | 12V 1Ah Battery  | 12V Note | 5V Note
 ---- | ------- | ---------- | ------- | ---------------- | ---- | ----
 96   | Standard Rear | 100% | 0.42A | 2 hours 22 minutes | Varies from 0.34A to 0.42A | Varies from 0.85 to 0.98A
 96   | Standard Rear | 75%  | 0.31A | 3 hours 12 minutes | Varies from 0.25A to 0.31A | Varies from 0.62 to 0.72A
