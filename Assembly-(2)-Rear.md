@@ -2,6 +2,7 @@
 
 The plastics for the rear are assembled similarly to the fronts.
 Attach the AVR board to the back of the LED board using one 20mm (or 16mm with older kits) and one 45mm screw (use a washer on each screw and an 1/8" spacer between the boards on each screw).
+Note: If you have a Rotopod Periscope Lifter in your dome, the AVR board (mounted to the back of the rear LED board) will hinder the wires for the lifter motor. In this case you should NOT mount the AVR board to the back of the LED board; instead mount it remotely and connect it to the rear LED board using a 3-pin cable. 
 
 ![](https://lh3.googleusercontent.com/-uUQtMu2U4ic/VBzyhEYaiaI/AAAAAAACT0I/F4ciaoZ5KyU/w300/IMAG0644.jpg)
 ![](https://lh3.googleusercontent.com/-V8LLzV8NCqk/VBzyhNFPkBI/AAAAAAACT0I/Df_xRqcqhcg/w300/IMAG0642.jpg)
