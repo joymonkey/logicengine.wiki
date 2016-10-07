@@ -17,7 +17,8 @@ To help diffuse the LED colors, lightly sand both sides of the inner-screen (the
 
 Line up all the plastic parts with the LED PCB (the one with two sets of pins) to ensure they're all the correct way up.
 
-![oo](https://rseries-open-control.googlecode.com/svn/trunk/Media/Misc/LEwiki/front_bez_orientation1.jpg) ![oo](https://rseries-open-control.googlecode.com/svn/trunk/Media/Misc/LEwiki/front_bez_orientation2.jpg)
+![](https://raw.githubusercontent.com/joymonkey/logicengine/master/docs/img/front_bez_orientation1.jpg)
+![](https://raw.githubusercontent.com/joymonkey/logicengine/master/docs/img/front_bez_orientation2.jpg)
 
 Determine which side of the outer bezel will face out; we'll call this the front surface. Remove any paper liner from the front surface (handy tip- if teeny pieces of paper remain between the holes you can use some masking tape to pull it up). Press the two brass inserts into their holes with some light force - a pliers may be used to squeeze them into place.<br>
 
