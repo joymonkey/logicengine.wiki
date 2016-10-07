@@ -8,4 +8,4 @@ Screw the set screws into the mounting holes of the logic surrounds (4 for each 
 
 Place the clear screen over the set screws, then position the logic engine assembly in place. The set screws will go through the outer bezel, leaving enough thread to be secured with the hex nuts. The hex nuts can prove to be very tricky to place and tighten - it may help to find someone with small fingers and bribe them into helping. Another trick is to hook the nut onto the end of your 1.5mm hex key, then place the key onto the set screw; this prevents the nut from falling while you position and tighten it.
 
-[https://rseries-open-control.googlecode.com/svn/trunk/Media/Misc/Logic_Engine_Parts.png]
+![](https://raw.githubusercontent.com/joymonkey/logicengine/master/docs/img/Logic_Engine_Parts.png)
