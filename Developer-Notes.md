@@ -17,3 +17,15 @@ Although the LED boards are wired in a serpentine (zigzag) configuration, the LE
     __24__25__26__27__28__29__30__31__32__33__34__35__36__37__38__39__40__41__42__43__44__45__46__47
     48__49__50__51__52__53__54__55__56__57__58__59__60__61__62__63__64__65__66__67__68__69__70__71__
     __72__73__74__75__76__77__78__79__80__81__82__83__84__85__86__87__88__89__90__91__92__93__94__95
+
+#Teensy Reactor Pins Used
+* Microphone Input: A9
+* Adjust Select: Front=0  Rear=1
+* UART Rx/Tx: 7/8 (Serial3)
+* I2C: 19 (SCL), 18(SDA)
+* Front LEDs: 21
+* Rear LEDs: 22
+* Delay Trimpot: A1
+* Fade Trimpot: A2
+* Bright Trimpot: A3
+* Color Trimpot: A6
