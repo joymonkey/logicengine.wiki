@@ -1,4 +1,7 @@
 #Assembly (2016 model)
+
+For previous versions, see the [[Older-Versions-(pre-2016)]] page.
+
 Assembly of the Logic Engine is relatively simple, and has been streamlined from previous versions. Each front and rear logic now uses identical hardware. The general assembly procedure is...
 
 1.    Assemble a set of plastics & hardware
