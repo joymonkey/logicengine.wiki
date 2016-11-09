@@ -1,0 +1,48 @@
+#Assembly (2016 model)
+Assembly of the Logic Engine is relatively simple, and has been streamlined from previous versions. Each front and rear logic now uses identical hardware. The general assembly procedure is...
+
+1.    Assemble a set of plastics & hardware
+2.    Thread fiber-optic cable through the bezels (spaced 1/2" apart) and cut flush with surface
+3.    Mount LED board to the fiber-optic assembly
+
+#Part List
+##Electronics
+- (1) Teensy Reactor board w/ Teensy 3.1
+- (1) Rear Logic LED Board
+- (2) Front Logic LED Boards
+- (2) 3-wire cables
+
+##Plastics
+- (1) Rear Inner Bezel (black 1/8" acrylic)
+- (1) Rear Outer Bezel (black 1/8" acrylic)
+- (1) Rear Inner Screen (clear 1/16" non-glare acrylic)
+- (1) Rear Outer Screen (clear 1/16" non-glare acrylic)
+- (2) Front Inner Bezel (black 1/8" acrylic)
+- (2) Front Outer Bezel (black 1/8" acrylic)
+- (2) Front Inner Screen (clear 1/16" non-glare acrylic)
+- (2) Front Outer Screen (clear 1/16" non-glare acrylic)
+
+##Hardware
+- (6) M3 20mm Screws
+- (14) M3 30mm Screws
+- (6) Brass Threaded Inserts
+- (6) 1/2" spacers
+- (14) M3 Hex nuts
+- (28) Nylon Washers
+- (1) 2.5mm Hex Key
+
+#Assembly Procedure
+1. Remove any protective film/paper form the surfaces of the plastic parts.
+2. Press-fit threaded inserts into the outer bezel. Note that the rear outer bezel is not asymetrical, so be sure to insert them into the correct side.
+3. Place a nylon washer on two 20mm screws and pass them through the inner screen and inner bezel. The inner screen should have its non-glare surface to the back, and again, check the orientation of the rear inner bezel so its holes match the pattern of the rear LED board and outer bezel.
+4. Place 1/2" spacers on the 20mm screws and attach this "inner assembly" to the outer bezel by screwing the 20mm screws into the threaded inserts.
+5. Clip the end of the fiber-optic cable with a flush-cutter. Ensure the end is relatively round and not pinched.
+6. Insert the fiber-optic cable through a hole in the outer bezel and push it into the corresponding hole in the inner bezel. Ensure that it is pushed close to the surface of the inner screen.
+7. With a flush-cutter flush with the surface of the outer bezel, clip the fiber-optic cable.
+8. Go to step 5. Repeat until all holes have been "fibered".
+9. With all fibers placed, you're almost done. Place nylon washers on 30mm mounting screws (6 for rear, 4 for each front), then place the screws through the mounting holes of the LED board. 
+10. Place nylon washers on 30mm screws, on other side of the LED board. These will act as spacers between the LED board and assembly, and reduce pressure on the LED board once it is mounted to your logic surrounds.
+11. Insert 30mm screws through the assembly so their ends poke through the outer bezel. Place the outer screen on their ends (non-glare side facing out).
+12. Gently screw the 30mm screws into your logic surrounds. **Do not over-tighten.** Alternatively place nuts on the ends of the 30mm screws (if you weren't planning on attaching to logic surrounds straight away). 
+13. Connect the LED board to the "Teensy Reactor" board using a 3-pin cable. Apply power to the Teensy Reactor board (using up to 38V into its screw terminal).
+14. Sit back and enjoy the blinky.
