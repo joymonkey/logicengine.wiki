@@ -10,10 +10,13 @@ Assembly of the Logic Engine is relatively simple, and has been streamlined from
 
 #Part List
 ##Electronics
-- (1) Teensy Reactor board w/ Teensy 3.1
+- (1) Teensy Reactor board with Teensy 3.1
 - (1) Rear Logic LED Board
 - (2) Front Logic LED Boards
-- (2) 3-wire cables
+- (2) 3pin 30cm cables (22awg)
+- (1) 3pin 15cm cable (22awg)
+- (1) Electret microphone
+- (1) 2pin cable
 
 ##Plastics
 - (1) Rear Inner Bezel (black 1/8" acrylic)
