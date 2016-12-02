@@ -13,8 +13,8 @@ The address field is interpreted as follows:
 3 - RLD  (Rear Logic Display)  
 4 - Front PSI  
 5 - Rear PSI  
-6 - Front Holo
-7 - Rear Holo 
+6 - Front Holo  
+7 - Rear Holo  
 8 - Top Holo  
 
 For example, to tell all the logics to perform the "short circuit" animation sequence, we would send the command 0T4
