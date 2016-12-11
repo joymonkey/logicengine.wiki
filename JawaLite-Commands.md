@@ -36,8 +36,8 @@ I've market commands that are not relevant to the Logic Engine as [N/A]. All oth
 - H = Shifts the color Hue of specific logics  
     0-3Hx where x=0 to 255
 - I = [N/A] Send R/C channel Information
-- J = Adjust global Brightness of logics  
-        0Jx where x=0 to 255
+- J = Adjust Brightness of logics  
+        0-3Jx where x=0 to 255
 - K
 - L = [N/A] Load a character into loadable fonts
 - M = set message for the text. 0= all logics, 1=TFLD, 2=BFLD, 3=RLD  
