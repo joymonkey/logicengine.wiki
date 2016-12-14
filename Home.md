@@ -1,3 +1,5 @@
+>\* **More pages ([[Assembly|Assembly]] etc) available under the Pages drop-down on the right** *
+
 #Introduction
 Logic Displays are the blinky lights in the rectangular openings of R2-D2's dome (2 front, 1 rear) that separate dead droids from the living.
 
