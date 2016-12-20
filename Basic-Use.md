@@ -12,6 +12,7 @@ To adjust the default color, brightness and speeds of the logic patterns, place 
 * **FADE** : This adjusts the pause time of each LED as it is cycling though 'tween' colors.
 * **BRI** : This adjusts the overall brightness of the logic (clockwise = brighter).
 * **COLOR** : This shifts the color hue of the current color palette through the color spectrum.
+Adjust the settings as you see fit, then remove the jumper to save the current settings to memory. These settings are saved to EEPROM memory, and will remain even after power is cycled.
 
 #Communication
 The Teensy Reactor will listen for Jawalite serial commands coming from a Marcduino, Arduino, JEDI Controller or anything that can talk basic TTL at the JEDI standard speed of 2400 bauds.
