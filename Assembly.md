@@ -38,6 +38,9 @@ Assembly of the Logic Engine is relatively simple, and has been streamlined from
 - (1) 2.5mm Hex Key
 
 #Assembly Procedure
+
+>\* **Sorry for the lack of photos. For a nice step by step build with lots of photos, see Christopher's build log [here](http://astromech.net/forums/showthread.php?30095&p=418308#post418308)** *
+
 1. Remove any protective film/paper form the surfaces of the plastic parts.
 2. Press-fit threaded inserts into the outer bezel. Note that the rear outer bezel is not asymetrical, so be sure to insert them into the correct side.
 3. Place a nylon washer on two 20mm screws and pass them through the inner screen and inner bezel. The inner screen should have its non-glare surface to the back, and again, check the orientation of the rear inner bezel so its holes match the pattern of the rear LED board and outer bezel.
