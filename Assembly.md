@@ -2,7 +2,7 @@
 
 For previous versions, see the [[Older-Versions-(pre-2016)]] page.
 
-Also, see the assembly sheet included with the newer kits (PDF is [here](https://raw.githubusercontent.com/joymonkey/logicengine/master/docs/Logic Engine 2 cheat sheet.pdf))
+Also, see the assembly sheet included with the newer kits (PDF is [here](https://raw.githubusercontent.com/joymonkey/logicengine/master/docs/Logic_Engine_2_cheat_sheet.pdf) )
 
 Assembly of the Logic Engine is relatively simple, and has been streamlined from previous versions. Each front and rear logic now uses identical hardware. The general assembly procedure is...
 
