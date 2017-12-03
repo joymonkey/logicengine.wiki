@@ -1,4 +1,4 @@
-#Assembly (2016 model)
+# Assembly (2016 model)
 
 For previous versions, see the [[Older-Versions-(pre-2016)]] page.
 
@@ -10,8 +10,8 @@ Assembly of the Logic Engine is relatively simple, and has been streamlined from
 2.    Thread fiber-optic cable through the bezels (spaced 1/2" apart) and cut flush with surface
 3.    Mount LED board to the fiber-optic assembly
 
-#Part List
-##Electronics
+# Part List
+## Electronics
 - (1) Teensy Reactor board with Teensy 3.1
 - (1) Rear Logic LED Board
 - (2) Front Logic LED Boards
@@ -20,7 +20,7 @@ Assembly of the Logic Engine is relatively simple, and has been streamlined from
 - (1) Electret microphone
 - (1) 2pin cable
 
-##Plastics
+## Plastics
 - (1) Rear Inner Bezel (black 1/8" acrylic)
 - (1) Rear Outer Bezel (black 1/8" acrylic)
 - (1) Rear Inner Screen (clear 1/16" non-glare acrylic)
@@ -30,7 +30,7 @@ Assembly of the Logic Engine is relatively simple, and has been streamlined from
 - (2) Front Inner Screen (clear 1/16" non-glare acrylic)
 - (2) Front Outer Screen (clear 1/16" non-glare acrylic)
 
-##Hardware
+## Hardware
 - (6) M3 20mm Screws
 - (14) M3 30mm Screws
 - (6) Brass Threaded Inserts
@@ -39,7 +39,14 @@ Assembly of the Logic Engine is relatively simple, and has been streamlined from
 - (28) Nylon Washers
 - (1) 2.5mm Hex Key
 
-#Assembly Procedure
+## Bonus Mounty Thing!
+(used to piggyback Teensy Reactor onto rear logic display)
+- (1) Plastic mounting plate
+- (1) 3pin 10cm cable (22awg)
+- (3) 1/8" spacers, M3 10mm screws, washers & nuts
+- (4) M3 35mm screws
+
+# Assembly Procedure
 
 >\* **Sorry for the lack of photos. For a nice step by step build with lots of photos, see Christopher's build log [here](http://astromech.net/forums/showthread.php?30095&p=418308#post418308)** *
 
