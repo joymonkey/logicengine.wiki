@@ -3,8 +3,8 @@ JawaLite is a command protocol originally developed by Scott Gray for the JEDI D
 
 JawaLite command syntax uses plain text format, followed by a carriage return.  
 Format is address - command letter - value:  
-    **xxYzzz<cr>**  
-where xx= address (one or two chars), Y=command letter, zzz=optional argument, <cr>= carriage return character ('\r'=0x13)
+    **xYzzz<cr>**  
+where x= address (one char), Y=command letter, zzz=optional argument, <cr>= carriage return character ('\r'=0x13)
 
 The address field is interpreted as follows:  
 0 - global address, addresses all the displays that support the command  
