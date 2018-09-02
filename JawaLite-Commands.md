@@ -33,6 +33,8 @@ These are the Jawalite commands that are currently supported by the Logic Engine
     0-3Hx where x=0 to 255
 - J = Adjust Brightness of logics  
         0-3Jx where x=0 to 255
+- O = Set on/off state of logics  
+    0-3Ox where x=0 (off) or x=1 (on)
 - P = Define a custom Parameter  
     0-3P70  - "Reset" revert to factory default logic speeds & colors  
     0-3P71  - "Load" revert to logic speeds & colors stored in EEPROM  
