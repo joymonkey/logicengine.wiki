@@ -33,6 +33,8 @@ These are the Jawalite commands that are currently supported by the Logic Engine
     0-3Hx where x=0 to 255
 - J = Adjust Brightness of logics  
         0-3Jx where x=0 to 255
+- K = Modifies the maximum color Saturation of specific logics  
+    0-3Kx where x=200 to 255
 - O = Set on/off state of logics  
     0-3Ox where x=0 (off) or x=1 (on)
 - P = Define a custom Parameter  
