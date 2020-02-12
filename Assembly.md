@@ -1,3 +1,9 @@
+# Assembly (2018+ model)
+
+Assembly is very similar to the 2016 version detailed below, but the YouTube assembly video may make things a little clearer...
+
+[![RSeries Logic Engine assembly](http://img.youtube.com/vi/-zFKEQMD_RY/0.jpg)](http://www.youtube.com/watch?v=-zFKEQMD_RY "RSeries Logic Engine assembly")
+
 # Assembly (2016 model)
 
 For previous versions, see the [[Older-Versions-(pre-2016)]] page.
