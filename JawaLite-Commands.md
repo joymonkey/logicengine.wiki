@@ -25,27 +25,26 @@ Manual](https://sites.google.com/a/jedicontrol.com/www/JawaLite2_0_X12.pdf?attre
 
 These are the Jawalite commands that are currently supported by the Logic Engine...
 
-- F = Adjusts Fade time/speed of specific logics (time a pixel will stay paused at a tween color)  
+- **F** = Adjusts Fade time/speed of specific logics (time a pixel will stay paused at a tween color)  
     0-3Fx where x=0 to 16
-- G = Adjusts Delay time/speed of specific logics (max time a pixel will stay paused at a key color)  
+- **G** = Adjusts Delay time/speed of specific logics (max time a pixel will stay paused at a key color)  
     0-3Fx where x=0 to 255
-- H = Shifts the color Hue of specific logics  
+- **H** = Shifts the color Hue of specific logics  
     0-3Hx where x=0 to 255
-- J = Adjust Brightness of logics  
+- **J** = Adjust Brightness of logics  
         0-3Jx where x=0 to 255
-- K = Modifies the maximum color Saturation of specific logics  
+- **K** = Modifies the maximum color Saturation of specific logics  
     0-3Kx where x=200 to 255
-- M = Scroll a text Message on the specified logic display
-    example: 0MHello World  -  Scroll "Hello World" on all three logic displays
-    example: 2MHi Mom!  -  Scroll "Hi Mom!" on the bottom front logic display
-- O = Set on/off state of logics  
+- **M** = Scroll a text Message  
+    0-3MHello World  -  Scroll "Hello World" on specified logic displays
+- **O** = Set on/off state of logics  
     0-3Ox where x=0 (off) or x=1 (on)
-- P = Define a custom Parameter  
+- **P** = Define a custom Parameter  
     0-3P70  - "Reset" revert to factory default logic speeds & colors  
     0-3P71  - "Load" revert to logic speeds & colors stored in EEPROM  
     0-3P72  - "Save" save current logic speeds & colors to EEPROM  
     0-3P73  - "Palette" cycle logic display through predefined color palettes
-- T = Change main mode Type  
+- **T** = Change main mode Type  
     0-3T0   - test (switches all logics to on)  
     0-3T1    - display to normal random  
     0T2  - flash, same as alarm  
