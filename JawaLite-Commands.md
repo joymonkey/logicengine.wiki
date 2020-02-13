@@ -21,7 +21,7 @@ For example, to tell all the logics to perform the "short circuit" animation seq
 
 # The Revised JawaLite Alphabet
 This list was compiled based on Scott Gray's [JawaLite 2.0 Programmers Reference
-Manual](http://www.jedicontrol.com/JawaLite2_0_X12.pdf?attredirects=0) documentation. Updated with commands used in [Curious Marc's version of Teeces code](http://www.curiousmarc.com/teeces-logics-dome-lights), and extra codes used by the Logic Engine.  
+Manual](https://sites.google.com/a/jedicontrol.com/www/JawaLite2_0_X12.pdf?attredirects=0) documentation. Updated with commands used in [Curious Marc's version of Teeces code](https://www.curiousmarc.com/r2-d2/teeces-dome-lights), and extra codes used by the Logic Engine.  
 
 These are the Jawalite commands that are currently supported by the Logic Engine...
 
@@ -35,6 +35,9 @@ These are the Jawalite commands that are currently supported by the Logic Engine
         0-3Jx where x=0 to 255
 - K = Modifies the maximum color Saturation of specific logics  
     0-3Kx where x=200 to 255
+- M = Scroll a text Message on the specified logic display
+    example: 0MHello World  -  Scroll "Hello World" on all three logic displays
+    example: 2MHi Mom!  -  Scroll "Hi Mom!" on the bottom front logic display
 - O = Set on/off state of logics  
     0-3Ox where x=0 (off) or x=1 (on)
 - P = Define a custom Parameter  
