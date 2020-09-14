@@ -19,3 +19,10 @@ A second set of Serial headers was added, with voltage dividers on each RX pin t
 # Serial Communication
 
 # I2C Communication
+
+# Battery Voltage Divider
+To allow for the droid's main battery level to be displayed on the logic displays, I added a voltage divider on the Reactor Zero. This takes the voltage from the screw terminal and uses two resistors to divide it down to 10%. At this level the voltage can be safely read by the microcontroller, so with appropriate firmware in place we can display battery level when commanded. A slight modification is needed to allow this.
+
+**V4/V5 Reactor Zero** : On the back of the board you will see a thru-hole labeled "DIV" and another labeled "A5". With your battery connected to the screw terminal, use a multimeter to check DC voltage between DIV and one of the GND pins. It should read approximately 10% of the voltage that you're providing to the screw terminal (so if you've connected a 12V battery, DIV should read about 1.2V). Power off and place a short length of insulated wire connecting DIV and A5, soldering each end in place. Now our firmware will be able to safely read the voltage when it does an AnalogRead on the A5 pin!
+
+**V6 Reactor Zero** : On the front of the board, to the right of the Adjust button, you should see solder-jumper pads labeled A5 on one pad and JP1 on the other pad. With your battery connected to the screw terminal, use a multimeter to check DC voltage between the JP1 pad and one of the black GND pins. It should read approximately 10% of the voltage that you're providing to the screw terminal (so if you've connected a 12V battery, DIV should read about 1.2V). Power off and carefully solder across both pads; this connects that 10% battery voltage to our A5 pin. Now our firmware will be able to safely read the voltage when it does an AnalogRead on the A5 pin!
