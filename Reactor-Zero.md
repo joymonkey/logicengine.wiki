@@ -18,6 +18,7 @@ A second set of Serial headers was added, with voltage dividers on each RX pin t
 
 # Serial Communication
 
+
 # I2C Communication
 
 # Battery Voltage Divider
