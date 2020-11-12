@@ -12,6 +12,10 @@ A second set of Serial headers was added, with voltage dividers on each RX pin t
 
 # Firmware and Programming 
 
+The latest version of the Firmware by TheJugg1er can be found here: 
+
+<a href="https://github.com/nhutchison/LogicEngine">Logic Engine Sketch</a>
+
 # Connecting LED Boards
 
 # Manual Settings Adjustment
