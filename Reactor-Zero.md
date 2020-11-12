@@ -30,11 +30,11 @@ If there have been no short presses (less than 1 second), and the button is long
 
 If multiple long presses are made, the display to change will cycle. The order is:
 
-0 presses - All displays 
-1 press - Front Top Logic 
-2 presses - Front Bottom Logic 
-3 presses - Rear Logic 
-4 presses - Both front logics
+0 presses - All displays <br>
+1 press - Front Top Logic <br>
+2 presses - Front Bottom Logic <br> 
+3 presses - Rear Logic <br>
+4 presses - Both front logics <br>
 
 It then cycles back to all displays.
 
