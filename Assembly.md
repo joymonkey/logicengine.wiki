@@ -1,4 +1,10 @@
-# Assembly (2018+ model)
+# Assembly (V6 / 2021 model)
+
+The V6 kit includes an updated rear assembly, with 112 LEDs (vs 96 LEDs on previous versions). Hardware has been refined for simpler assembly and includes hardware for club standard assemblies as well as Philip Wise's new curved rear logic assembly.
+
+V6 assembly video is still in the cutting room, but the instruction page included with the kit should suffice (also available here).
+
+# Assembly (2018 model)
 
 Assembly is very similar to the 2016 version detailed below, but the YouTube assembly video may make things a little clearer...
 
