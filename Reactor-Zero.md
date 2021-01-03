@@ -5,7 +5,7 @@ Original Logic Engine kits used two separate "AVR Boards" to control the blinkie
 ## V4/2018 and V5/2019
 <img src="https://raw.githubusercontent.com/joymonkey/logicengine/master/docs/img/Reactor-Zero-New-Pins.jpg" width="480">
 
-##  V6/2020 (Blue PCB)
+##  V6/2021 (Blue PCB)
 <img src="https://raw.githubusercontent.com/joymonkey/logicengine/master/docs/img/Reactor-Zero-V6-overview.jpg" width="480">
 
 A second set of Serial headers was added, with voltage dividers on each RX pin to make them 5V/3.3V safe without an additional adapter. The Front & Rear headers were changed from 3-pin to 4-pin headers to allow for the new 4-pin 112 LED rear LED board. The I2C pins (SDA and SCL) now have some level shifting mosfets so 5V devices can be used without an adapter. The "Adjust Front/Rear" switch was removed.
