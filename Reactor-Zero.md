@@ -49,8 +49,15 @@ The DELAY and FADE trimpots can be adjusted to control the pattern speeds. DELAY
 
 # Serial Communication
 
+The Reactor Zero will listen for [[Jawalite commands|JawaLite-Commands]] coming in over the serial port. These could come from a Marcduino, and Arduino, or other microcontroller in your droid.
+
+Note that since the Reactor Zero is a 3.3V device, any incoming signals (such as serial signals coming into the RX pin) should be around 3.3V to be on the safe side. If connecting to a 5V device (such as a Marcduino or PSI Pro) that 5V signal should be cut down to something that the Reactor Zero is happy with. The V6 Reactor Zero has a voltage divider built-in that reduces incoming voltage to the RX pin. For V4/V5 Reactor Zero boards, a separate voltage divider is recommended.
+
+Neil's firmware also supports an additional serial port, intended for use with Maxstang's excellent PSI Pro's. This serial port is labeled on the V6 board as (PSI).
 
 # I2C Communication
+
+My firmware doesn't support any I2C communication. If you need I2C, have a look at <a href="https://github.com/nhutchison/LogicEngine">Neil's firmware</a>.
 
 # Battery Voltage Divider
 To allow for the droid's main battery level to be displayed on the logic displays, I added a voltage divider on the Reactor Zero. This takes the voltage from the screw terminal and uses two resistors to divide it down to 10%. At this level the voltage can be safely read by the microcontroller, so with appropriate firmware in place we can display battery level when commanded. A slight modification is needed to allow this.
