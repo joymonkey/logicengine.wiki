@@ -12,37 +12,40 @@ A second set of Serial headers was added, with voltage dividers on each RX pin t
 
 # Firmware and Programming 
 
-The latest version of the Firmware by TheJugg1er can be found here: 
+You can find my basic Arduino sketches for the Reactor Zero board <a href="https://github.com/joymonkey/logicengine/tree/master/Arduino_Sketches">here</a>.
 
-<a href="https://github.com/nhutchison/LogicEngine">Logic Engine Sketch</a>
+For more advanced functions, the latest version of the Firmware by TheJugg1er can be found here: 
+<a href="https://github.com/nhutchison/LogicEngine">nhutchison/LogicEngine</a>
 
 # Connecting LED Boards
 
 # Manual Settings Adjustment
 
+To enter Adjustment mode using the V4/V5 Reactor Zero, slide the 'Adjust' switch from its center position to either the 'Front' or 'Rear' position.
+
+With the V6 Reactor Zero, press the 'Adjust' button briefly to enter Front adjustment mode. Hold the button for a few seconds to enter Rear adjustment mode.
+
+The Status LED will blink blue/white when adjusting the Front logics, or blink green/orange when adjusting the Rear.
+
+To save settings, on the V4/V5 Reactor Zero board return the Adjust switch to center. On the V6 Reactor Zero board holding the Adjust button for a few seconds will save the current settings.
+
+The Status LED will blink purple twice to indicate current settings have been saved, then go back to normal operation (slowly alternating between red and blue).
+
+To 'factory reset' settings, hold the button for 10 seconds and release. The status LED will blink purple 6 times, and you should see the logics return to their standard settings.
+
 ## Palette Adjustment
 
 Each press of the palette button will advance the palette by one color set. There are a total of six sets currently available, but more can be added easily.
 
-After changing the palette, a long press (1.5 seconds or more) will save any changes.
-
-If there have been no short presses (less than 1 second), and the button is long pressed then the display that will be changed will flash. Short presses will change the display.
-
-If multiple long presses are made, the display to change will cycle. The order is:
-
-0 presses - All displays <br>
-1 press - Front Top Logic <br>
-2 presses - Front Bottom Logic <br> 
-3 presses - Rear Logic <br>
-4 presses - Both front logics <br>
-
-It then cycles back to all displays.
-
-As noted above, after a short press in any mode where a display is cycled, the long press will exit programming mode, and save and settings.
+Each color palette can be further adjusted by turning the HUE trimpot on the board using a small screwdriver. Turning the trimpot will shift all key colors of the palette up or down the color spectrum.
 
 ## Brightness
 
 The Brightness can be changed using the BRI Pot on the board.  Turning Clockwise will increase brightness, anti-clockwise will decrease brightness.
+
+## Pattern Speeds
+
+The DELAY and FADE trimpots can be adjusted to control the pattern speeds. DELAY will change the length of time that each LED stays at each key color. FADE controls how fast we fade between one key color and the next.
 
 # Serial Communication
 
