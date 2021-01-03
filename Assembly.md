@@ -1,20 +1,23 @@
-# Assembly (V6 / 2021 model)
-
+<details close>
+<summary>Assembly (V6 / 2021 model)</summary>
 The V6 kit includes an updated rear assembly, with 112 LEDs (vs 96 LEDs on previous versions). Hardware has been refined for simpler assembly and includes hardware for club standard assemblies as well as Philip Wise's new curved rear logic assembly.
 
-V6 assembly video is still in the cutting room, but the instruction page included with the kit should suffice (also available here).
+V6 assembly video is still in the cutting room, but the instruction page included with the kit should suffice (also available [here](https://github.com/joymonkey/logicengine/tree/master/docs)).
+</details>
 
-# Assembly (2018 model)
+
+
+<details close>
+<summary>Assembly (2018 model)</summary>
 
 Assembly is very similar to the 2016 version detailed below, but the YouTube assembly video may make things a little clearer...
 
 [![RSeries Logic Engine assembly](http://img.youtube.com/vi/-zFKEQMD_RY/0.jpg)](http://www.youtube.com/watch?v=-zFKEQMD_RY "RSeries Logic Engine assembly")
+</details>
+<details close>
+<summary>Assembly (2016 model)</summary>
 
-# Assembly (2016 model)
-
-For previous versions, see the [[Older-Versions-(pre-2016)]] page.
-
-Also, see the assembly sheet included with the newer kits (PDF is [here](https://raw.githubusercontent.com/joymonkey/logicengine/master/docs/Logic_Engine_2_cheat_sheet.pdf) )
+Also, see the assembly sheet included with the kits (PDF is [here](https://github.com/joymonkey/logicengine/tree/master/docs) )
 
 Assembly of the Logic Engine is relatively simple, and has been streamlined from previous versions. Each front and rear logic now uses identical hardware. The general assembly procedure is...
 
@@ -76,3 +79,10 @@ Assembly of the Logic Engine is relatively simple, and has been streamlined from
 **IMPORTANT : Overtightening mounting screws may lead to PCB damage, please pay close attention here**
 13. Connect the LED board to the "Teensy Reactor" board using a 3-pin cable. Apply power to the Teensy Reactor board (using up to 38V into its screw terminal).
 14. Sit back and enjoy the blinky.
+</details>
+
+<details close>
+<summary>Assembly (pre-2016 models)</summary>
+
+For previous versions, see the [[Older-Versions-(pre-2016)]] page.
+</details>
