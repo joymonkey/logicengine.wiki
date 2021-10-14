@@ -14,6 +14,8 @@ Once settings are to your liking, hold the Adj button again for over a second an
 ## Updating Firmware
 Firmware can be updated via SD card, or OTA (over the air) via the web interface.
 
-If using an SD card, save the compiled firmware file as LEngine.bin in the root of the SD card. Press the reset button (next to the USB connector) and when the board reboots it should start updating itself.
+If using an SD card, save the compiled firmware file as LEngine.bin in the root of the SD card. Press the reset button (next to the USB connector) and the board will start to itself. This will take about 60 seconds, and during this time the board may appear to have frozen, give it some time and when complete the board should restart and begin the usual logic display patterns, and status LED blinking again.
+
+To do an OTA update, connect to the board as described above in the 'Web Interface' section. Go to the Setup->Firmware page. Click the 'Choose File' button and point it towards your LEngine.bin firmware file. Click the 'Reflash' button and the file will begin to transfer over wifi and be flashed to the board. During this process the Logic Displays will show a bar graph indicating progress, and the board will restart once complete.
 
 The Arduino IDE can also be used to customize, compile and upload new firmware to the board via USB. In some cases IO0 pin will need to be connected to GND to put it into  upload mode. IO0 is also known as Serial2 TX on our WReactor32 board.
