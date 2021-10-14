@@ -12,6 +12,7 @@ To get to the boards web interface, connect your computer or phone to the "R2-D2
 [![](https://github.com/joymonkey/logicengine/raw/master/docs/img/wreactor32/2-logics_th.png)](https://github.com/joymonkey/logicengine/raw/master/docs/img/wreactor32/2-logics.png "logics page")
 [![](https://github.com/joymonkey/logicengine/raw/master/docs/img/wreactor32/3-setup_th.png)](https://github.com/joymonkey/logicengine/raw/master/docs/img/wreactor32/3-setup.png "setup page")
 [![](https://github.com/joymonkey/logicengine/raw/master/docs/img/wreactor32/4-firmware_th.png)](https://github.com/joymonkey/logicengine/raw/master/docs/img/wreactor32/4-firmware.png "setup page")
+
 [![](https://github.com/joymonkey/logicengine/raw/master/docs/img/wreactor32/5-marcduino_th.png)](https://github.com/joymonkey/logicengine/raw/master/docs/img/wreactor32/5-marcduino.png "setup page")
 [![](https://github.com/joymonkey/logicengine/raw/master/docs/img/wreactor32/6-wifi_th.png)](https://github.com/joymonkey/logicengine/raw/master/docs/img/wreactor32/6-wifi.png "setup page")
 [![](https://github.com/joymonkey/logicengine/raw/master/docs/img/wreactor32/7-setuplogics_th.png)](https://github.com/joymonkey/logicengine/raw/master/docs/img/wreactor32/7-setuplogics.png "setup page")
