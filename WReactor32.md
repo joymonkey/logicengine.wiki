@@ -6,7 +6,7 @@ New hardware design aside, the big bonus here comes from some very clever firmwa
 
 Initial board design is based around an off-the-shelf Lolin D32 Pro board, which incorporates the WROVER module with a USB circuit, an SD card reader, and breakout for the I2C pins.
 ## Web Interface
-To get to the boards web interface, connect your computer or phone to the "R2-D2" wifi access point, and then point your web browser to 192.168.4.1
+To get to the boards web interface, connect your computer or phone to the "R2D2" wifi access point, using password "astromech" and then point your web browser to 192.168.4.1
 
 [![](https://github.com/joymonkey/logicengine/raw/master/docs/img/wreactor32/1-home_th.png)](https://github.com/joymonkey/logicengine/raw/master/docs/img/wreactor32/1-home.png "home page")
 [![](https://github.com/joymonkey/logicengine/raw/master/docs/img/wreactor32/2-logics_th.png)](https://github.com/joymonkey/logicengine/raw/master/docs/img/wreactor32/2-logics.png "logics page")
