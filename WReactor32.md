@@ -18,6 +18,11 @@ To get to the boards web interface, connect your computer or phone to the "R2D2"
 [![](https://github.com/joymonkey/logicengine/raw/master/docs/img/wreactor32/7-setuplogics_th.png)](https://github.com/joymonkey/logicengine/raw/master/docs/img/wreactor32/7-setuplogics.png "setup page")
 
 From this page you can make adjustments to the logic display settings, upload new firmware, adjust Marcduino related behavior, reset everything, and play around with logic patterns and animation sequences.
+
+## Resetting Wifi Settings & Disabling Wifi
+The "Wifi Rst" button on the board can be used to manually change wifi settings or disable the wifi features entirely. These features were added in the 20211016 firmware update.
+* Hold the "Wifi Rst" button for 2-4 seconds will toggle wifi on or off and reboot the board.
+* Hold the "Wifi Rst" button for 5+ seconds will reset wifi settings (SSID name & password) back to defaults, and enable wifi. 
 ## Manual Adjustment
 We now use 3 buttons and one trimpot to manually configure logic display settings. Hold Adj.Front or Adj.Rear for a second to enter adjustment mode for either display. With each short press of the same Adj button, the adjustment mode will cycle through "Shift Color Hues", "Adjust Brightness", "Adjust Fade Speed", "Adjust Pause Time". A short press of the Palette button will cycle through the preset color palettes.
 Once settings are to your liking, hold the Adj button again for over a second and the settings will be saved.
