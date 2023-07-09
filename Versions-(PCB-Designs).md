@@ -16,16 +16,22 @@ This time around the modular LED board idea was scrapped. The rear logic LED boa
 For this run the front LED boards were made slightly smaller to try and help with difficulties that some builders were having with mounting the previous version. In many cases the front logics get mounted so close together that there's just not enough space to have them both on top of each other; so a tiny amount was trimmed from the bottom of the front LED board to help with this. The rear LED board and AVR board remained unchanged.
 
 ## We Got Death Star : Late 2016
-This is an all new design, featuring smaller LEDs (SK6812), simpler fiber-optic placement, a more powerful single driver board and easier mounting.
-The rear LED board features Death Star plan artwork blatantly stolen from the [Haynes Death Star Owners Manual](https://amzn.to/3PMrp9a) by Chris Reiff & Chris Trevas.
+This is an all new design, featuring smaller LEDs (SK6812), simpler fiber-optic placement, a more powerful single driver board (the Teensy Reactor) and easier mounting.
+The rear LED board features Death Star plan artwork blatantly stolen from the [Haynes Death Star Owners Manual](https://amzn.to/3PMrp9a) by Chris Reiff & Chris Trevas. Because LED spacing is tighter, the overall fiber-optic assemblies became much more compact.
 
-## Enter The Zero : 
+<img src="https://github.com/joymonkey/logicengine/blob/master/docs/img/Deathstar1.jpg?raw=true" width="260"> <img src="https://github.com/joymonkey/logicengine/blob/master/docs/img/Deathstar2.jpg?raw=true" width="320"> <img src="https://github.com/joymonkey/logicengine/blob/master/docs/img/Deathstar3.jpg?raw=true" width="320">
+
+## Enter The Zero : [August 2018](https://astromech.net/forums/showthread.php?30271&p=485287#post485287)
 The Teensy Reactor board was replaced with a "Reactor Zero", based on the Arduino Zero design with an Atmel SAMD21. My own horrible firmware was eventually replaced with [Neil Hutchison's great work](https://github.com/nhutchison/LogicEngine).
 
-The Reactor Zero went through a few minor design changes through its lifespan. Voltage-dividing resistors were added to the serial Rx pins, to make it 5V tolerant and simpler to receive serial commands  from a Marcduino. I also offered a little adapter board to add these resistors to older boards.
+The Reactor Zero went through a few minor design changes through its lifespan. Voltage-dividing resistors were added to the serial Rx pins, to make it 5V tolerant and simpler to receive serial commands  from a Marcduino. I also offered a little adapter board to add these resistors to older boards. In 2020 the LED board pin headers went from 3-pin to 4-pin to better support the new Imahara rear LED board.
+
+<img src="https://github.com/joymonkey/logicengine/blob/master/docs/img/Reactor-Zero-20181125.jpg?raw=true" width="320"> <img src="https://github.com/joymonkey/logicengine/blob/master/docs/img/Reactor-Zero-20190915.jpg?raw=true" width="320"> <img src="https://github.com/joymonkey/logicengine/blob/master/docs/img/Reactor-Zero-20200830.jpg?raw=true" width="320">
 
 ## The DMX Rabbit Hole :
 Sometime around autumn 2017 I was requested to supply lighting systems for a more industrial application. Not many ended up going out in the real world, but this was an interesting few months. All boards were conformal coated for weather resistance, and I did a little test by submerging running boards into water for a few hours.
+
+<img src="https://github.com/joymonkey/logicengine/blob/master/docs/img/LogicEngineDMX.jpg?raw=true" width="300"> <img src="https://github.com/joymonkey/logicengine/blob/master/docs/img/LogicEngineDMX_2.jpg?raw=true" width="300"> <img src="https://github.com/joymonkey/logicengine/blob/master/docs/img/LogicEngineDMX_3.jpg?raw=true" width="300"> <img src="https://github.com/joymonkey/logicengine/blob/master/docs/img/LogicEngineDMX_4.jpg?raw=true" width="300">
 
 ## Imahara Edition : [Late 2020](https://astromech.net/forums/showthread.php?30271&p=536269#post536269)
 Not much changed for a long time. Then rear LED board was updated to squeeze in more LEDs, to be more screen accurate. Working with Philip Wise, we also worked out a way for the rear assembly to work with [his curved rear logic assembly](https://astromech.net/forums/showthread.php?40077) as an extra option. I also offered [an update kit](https://astromech.net/forums/showthread.php?40235) with just the rear assembly parts for anyone wanted to go curved. For prototyping, I converted a 3D printer into a pick-and-place machine to help with the monotonous job of placing all those LEDs (ironically it would have been much faster for me to place them manually than develop this monster, but it was a fun sidetrack).
