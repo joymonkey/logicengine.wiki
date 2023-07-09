@@ -15,8 +15,9 @@ This time around the modular LED board idea was scrapped. The rear logic LED boa
 ## The Revengening! : June 2015
 For this run the front LED boards were made slightly smaller to try and help with difficulties that some builders were having with mounting the previous version. In many cases the front logics get mounted so close together that there's just not enough space to have them both on top of each other; so a tiny amount was trimmed from the bottom of the front LED board to help with this. The rear LED board and AVR board remained unchanged.
 
-## The Teensy Weensy : Late 2016
+## We Got Death Star : Late 2016
 This is an all new design, featuring smaller LEDs (SK6812), simpler fiber-optic placement, a more powerful single driver board and easier mounting.
+The rear LED board features Death Star plan artwork blatantly stolen from the [Haynes Death Star Owners Manual](https://amzn.to/3PMrp9a) by Chris Reiff & Chris Trevas.
 
 ## Enter The Zero : 
 The Teensy Reactor board was replaced with a "Reactor Zero", based on the Arduino Zero design with an Atmel SAMD21. My own horrible firmware was eventually replaced with [Neil Hutchison's great work](https://github.com/nhutchison/LogicEngine).
