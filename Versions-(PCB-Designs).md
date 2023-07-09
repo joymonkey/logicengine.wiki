@@ -1,11 +1,15 @@
 Over the years I've tweaked the design of the LED and AVR boards slightly to help make assembly or manufacture simpler. Here's a rundown of all the variants!
 
-## Original Run : December 2013
+## Original Run : [December 2013](https://astromech.net/forums/showthread.php?16929)
+[<img src="https://lh3.googleusercontent.com/-S0jYTXzhH0A/Us6R87LWZrI/AAAAAAABxeY/By7yGOOm0O8/w1024/IMAG1814.jpg" width="320">](https://lh3.googleusercontent.com/-S0jYTXzhH0A/Us6R87LWZrI/AAAAAAABxeY/By7yGOOm0O8/w1024/IMAG1814.jpg)
+
 The LED boards are noticeably different from all the other runs. In an effort to keep pricing down I made them modular, so the rear logic LED board is actually made up of two 48 LED boards soldered together. The fronts are the same 48 LED boards, though only 40 of those are actually used (the AVR board tells one row from each board to sit it out). These were all Oshpark purple boards, and the back of the boards sported the Royal Engineers of Naboo (REON) logo.
 
 These used AVR Boards, similar to an Arduino UNO. Due to memory limits with the 328P chip, one AVR Board was used to run the front logics, and a separate AVR Board was used for the rear. Each sported a microSD card reader that was never used (I had wanted SD cards to hold fancy animation scripts, but lacked any coding skill to make it happen).
 
-## The Sequel : September 2014
+## The Sequel : [September 2014](https://astromech.net/forums/showthread.php?19774)
+[<img src="http://lh3.googleusercontent.com/-w1mqFr98qBw/VKmsH9ZI5dI/AAAAAAACWDk/M0dESa1buAI/w1280/IMG_5517.JPG" width="320">](http://lh3.googleusercontent.com/-w1mqFr98qBw/VKmsH9ZI5dI/AAAAAAACWDk/M0dESa1buAI/w1280/IMG_5517.JPG)
+
 This time around the modular LED board idea was scrapped. The rear logic LED board became a single PCB with 96 LEDs and Kenny's photo/McQuarrie artwork on the back. The front LED logic LED boards became a little smaller and have C3PO artwork on the back. Plastics and hardware also changed slightly this run - since the LED boards were more symmetrical some of the plastics no longer needed the cuts to indicate orientation.
 
 ## The Revengening! : June 2015
@@ -23,7 +27,7 @@ The Reactor Zero went through a few minor design changes through its lifespan. V
 Sometime around autumn 2017 I was requested to supply lighting systems for a more industrial application. Not many ended up going out in the real world, but this was an interesting few months. All boards were conformal coated for weather resistance, and I did a little test by submerging running boards into water for a few hours.
 
 ## Imahara Edition : [Late 2020](https://astromech.net/forums/showthread.php?30271&p=536269#post536269)
-Not much changed for a long time. Then rear LED board was updated to squeeze in more LEDs, to be more screen accurate. Working with Philip Wise, we also worked out a way for the rear assembly to work with his curved rear logic assembly as an extra option. For prototyping, I converted a 3D printer into a pick-and-place machine to help with the monotonous job of placing all those LEDs (ironically it would have been much faster for me to place them manually than develop this monster, but it was a fun sidetrack).
+Not much changed for a long time. Then rear LED board was updated to squeeze in more LEDs, to be more screen accurate. Working with Philip Wise, we also worked out a way for the rear assembly to work with [his curved rear logic assembly](https://astromech.net/forums/showthread.php?40077) as an extra option. I also offered [an update kit](https://astromech.net/forums/showthread.php?40235) with just the rear assembly parts for anyone wanted to go curved. For prototyping, I converted a 3D printer into a pick-and-place machine to help with the monotonous job of placing all those LEDs (ironically it would have been much faster for me to place them manually than develop this monster, but it was a fun sidetrack).
 
 Front assembly and driver board stayed the same. Due to these little LEDs requiring a Clock pin as well as Data, connecting to the Reactor Zero board took a little finagling of the cable, but it worked nicely.
 
