@@ -12,7 +12,7 @@ These used AVR Boards, similar to an Arduino UNO. Due to memory limits with the 
 
 This time around the modular LED board idea was scrapped. The rear logic LED board became a single PCB with 96 LEDs and Kenny's photo/McQuarrie artwork on the back. The front LED logic LED boards became a little smaller and have C3PO artwork on the back. Plastics and hardware also changed slightly this run - since the LED boards were more symmetrical some of the plastics no longer needed the cuts to indicate orientation.
 
-## The Revengening! : June 2015
+## The Revengening! : [June 2015](https://astromech.net/forums/showthread.php?23045)
 For this run the front LED boards were made slightly smaller to try and help with difficulties that some builders were having with mounting the previous version. In many cases the front logics get mounted so close together that there's just not enough space to have them both on top of each other; so a tiny amount was trimmed from the bottom of the front LED board to help with this. The rear LED board and AVR board remained unchanged.
 
 ## We Got Death Star : Late 2016
