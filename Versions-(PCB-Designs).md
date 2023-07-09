@@ -1,5 +1,8 @@
 Over the years I've tweaked the design of the LED and AVR boards slightly to help make assembly or manufacture simpler. Here's a rundown of all the variants!
 
+## Vulcan Logic Prototype : Sometime 2013
+This behemoth was seen at Droidcon 2. Using off-the-shelf RGB LED matrixes, and a ridiculous amount of fiber-optic cable. This is where we started to move away from the Teeces name, as these were significantly different beasts. Thankfully Michael Erwin encouraged me to design my own LED boards, making the whole assembly much less chonky.
+
 ## Original Run : [December 2013](https://astromech.net/forums/showthread.php?16929)
 [<img src="https://lh3.googleusercontent.com/-S0jYTXzhH0A/Us6R87LWZrI/AAAAAAABxeY/By7yGOOm0O8/w1024/IMAG1814.jpg" width="320">](https://lh3.googleusercontent.com/-S0jYTXzhH0A/Us6R87LWZrI/AAAAAAABxeY/By7yGOOm0O8/w1024/IMAG1814.jpg)
 
@@ -10,16 +13,25 @@ These used AVR Boards, similar to an Arduino UNO. Due to memory limits with the 
 ## The Sequel : [September 2014](https://astromech.net/forums/showthread.php?19774)
 [<img src="http://lh3.googleusercontent.com/-w1mqFr98qBw/VKmsH9ZI5dI/AAAAAAACWDk/M0dESa1buAI/w1280/IMG_5517.JPG" width="320">](http://lh3.googleusercontent.com/-w1mqFr98qBw/VKmsH9ZI5dI/AAAAAAACWDk/M0dESa1buAI/w1280/IMG_5517.JPG)
 
-This time around the modular LED board idea was scrapped. The rear logic LED board became a single PCB with 96 LEDs and Kenny's photo/McQuarrie artwork on the back. The front LED logic LED boards became a little smaller and have C3PO artwork on the back. Plastics and hardware also changed slightly this run - since the LED boards were more symmetrical some of the plastics no longer needed the cuts to indicate orientation.
+This time around the modular LED board idea was scrapped. The rear logic LED board became a single PCB with 96 LEDs and Kenny's photo/McQuarrie artwork on the back. The front LED logic LED boards (V7.0) became a little smaller and have C3PO artwork on the back. Plastics and hardware also changed slightly this run - since the LED boards were more symmetrical some of the plastics no longer needed the cuts to indicate orientation.
 
 ## The Revengening! : [June 2015](https://astromech.net/forums/showthread.php?23045)
-For this run the front LED boards were made slightly smaller to try and help with difficulties that some builders were having with mounting the previous version. In many cases the front logics get mounted so close together that there's just not enough space to have them both on top of each other; so a tiny amount was trimmed from the bottom of the front LED board to help with this. The rear LED board and AVR board remained unchanged.
+For this run the front LED boards (now V7.1) were made slightly smaller to try and help with difficulties that some builders were having with mounting the previous version. In many cases the front logics get mounted so close together that there's just not enough space to have them both on top of each other; so a tiny amount was trimmed from the bottom of the front LED board to help with this. The rear LED board and AVR board remained unchanged.
 
 ## We Got Death Star : Late 2016
-This is an all new design, featuring smaller LEDs (SK6812), simpler fiber-optic placement, a more powerful single driver board (the Teensy Reactor) and easier mounting.
+This run was an all new design, featuring smaller LEDs (SK6812), simpler fiber-optic placement, a more powerful single driver board (the Teensy Reactor) and easier mounting.
 The rear LED board features Death Star plan artwork blatantly stolen from the [Haynes Death Star Owners Manual](https://amzn.to/3PMrp9a) by Chris Reiff & Chris Trevas. Because LED spacing is tighter, the overall fiber-optic assemblies became much more compact.
 
 <img src="https://github.com/joymonkey/logicengine/blob/master/docs/img/Deathstar1.jpg?raw=true" width="260"> <img src="https://github.com/joymonkey/logicengine/blob/master/docs/img/Deathstar2.jpg?raw=true" width="320"> <img src="https://github.com/joymonkey/logicengine/blob/master/docs/img/Deathstar3.jpg?raw=true" width="320">
+
+The front assembly also benefited from the smaller LEDs. The number of different screws and spacers was reduced, making the whole assembly process a lot easier.
+
+<img src="https://github.com/joymonkey/logicengine/blob/master/docs/img/2016front1.jpg?raw=true" width="320">
+<img src="https://github.com/joymonkey/logicengine/blob/master/docs/img/2016front2.jpg?raw=true" width="320">
+
+The Teensy Reactor board was a huge step up from the old 328P AVR Boards. I also moved over to using more trustworthy Pololu voltage regulators.
+
+<img src="https://github.com/joymonkey/logicengine/blob/master/docs/img/TeensyReactorPrototype.jpg?raw=true" width="320">
 
 ## Enter The Zero : [August 2018](https://astromech.net/forums/showthread.php?30271&p=485287#post485287)
 The Teensy Reactor board was replaced with a "Reactor Zero", based on the Arduino Zero design with an Atmel SAMD21. My own horrible firmware was eventually replaced with [Neil Hutchison's great work](https://github.com/nhutchison/LogicEngine).
@@ -33,12 +45,17 @@ Sometime around autumn 2017 I was requested to supply lighting systems for a mor
 
 <img src="https://github.com/joymonkey/logicengine/blob/master/docs/img/LogicEngineDMX.jpg?raw=true" width="300"> <img src="https://github.com/joymonkey/logicengine/blob/master/docs/img/LogicEngineDMX_2.jpg?raw=true" width="300"> <img src="https://github.com/joymonkey/logicengine/blob/master/docs/img/LogicEngineDMX_3.jpg?raw=true" width="300"> <img src="https://github.com/joymonkey/logicengine/blob/master/docs/img/LogicEngineDMX_4.jpg?raw=true" width="300">
 
-## Imahara Edition : [Late 2020](https://astromech.net/forums/showthread.php?30271&p=536269#post536269)
+## Imahara Edition Rear Logic : [Late 2020](https://astromech.net/forums/showthread.php?30271&p=536269#post536269)
 Not much changed for a long time. Then rear LED board was updated to squeeze in more LEDs, to be more screen accurate. Working with Philip Wise, we also worked out a way for the rear assembly to work with [his curved rear logic assembly](https://astromech.net/forums/showthread.php?40077) as an extra option. I also offered [an update kit](https://astromech.net/forums/showthread.php?40235) with just the rear assembly parts for anyone wanted to go curved. For prototyping, I converted a 3D printer into a pick-and-place machine to help with the monotonous job of placing all those LEDs (ironically it would have been much faster for me to place them manually than develop this monster, but it was a fun sidetrack).
 
-Front assembly and driver board stayed the same. Due to these little LEDs requiring a Clock pin as well as Data, connecting to the Reactor Zero board took a little finagling of the cable, but it worked nicely.
+<img src="https://github.com/joymonkey/logicengine/blob/master/docs/img/ImaharaRLD1.jpg?raw=true" width="320"> <img src="https://github.com/joymonkey/logicengine/blob/master/docs/img/ImaharaRLD2.jpg?raw=true" width="320"> <img src="https://github.com/joymonkey/logicengine/blob/master/docs/img/ImaharaRLD3.jpg?raw=true" width="320">
+
+During development of this rear board, Grant Imahara very sadly and unexpectedly passed away. As a tribute, a portrait of Grant was added to the back of the PCB and a portion of every sale has been donated to the Grant Imahara STEAM Foundation ever since. I haven't mentioned or shown the PCB artwork in any of the forum threads, intending it to be a nice surprise for builders.
 
 ## WReactor32 : [October 2021](https://astromech.net/forums/showthread.php?40649-RSeries-Logic-Engine-dome-lighting-kit-250-(Jan-2021)-Open&p=551816#post551816)
+
 Chip shortages made the Reactor Zero impossible to make, but ESP32 modules seemed unaffected, so we pivoted to using an off-the-shelf ESP32 board (a Lolin D32 Pro). Firmware was [written by Skelmir](https://github.com/reeltwo/WLogicEngine32), and wifi fanciness was introduced.
+
+<img src="https://github.com/joymonkey/logicengine/blob/master/docs/img/WREACTOR32-PCB.png?raw=true" width="420">
 
 
