@@ -3,6 +3,8 @@ Over the years I've tweaked the design of the LED and AVR boards slightly to hel
 ## Original Run : December 2013
 The LED boards are noticeably different from all the other runs. In an effort to keep pricing down I made them modular, so the rear logic LED board is actually made up of two 48 LED boards soldered together. The fronts are the same 48 LED boards, though only 40 of those are actually used (the AVR board tells one row from each board to sit it out). These were all Oshpark purple boards, and the back of the boards sported the Royal Engineers of Naboo (REON) logo.
 
+These used AVR Boards, similar to an Arduino UNO. Due to memory limits with the 328P chip, one AVR Board was used to run the front logics, and a separate AVR Board was used for the rear. Each sported a microSD card reader that was never used (I had wanted SD cards to hold fancy animation scripts, but lacked any coding skill to make it happen).
+
 ## The Sequel : September 2014
 This time around the modular LED board idea was scrapped. The rear logic LED board became a single PCB with 96 LEDs and Kenny's photo/McQuarrie artwork on the back. The front LED logic LED boards became a little smaller and have C3PO artwork on the back. Plastics and hardware also changed slightly this run - since the LED boards were more symmetrical some of the plastics no longer needed the cuts to indicate orientation.
 
@@ -12,13 +14,20 @@ For this run the front LED boards were made slightly smaller to try and help wit
 ## The Teensy Weensy : Late 2016
 This is an all new design, featuring smaller LEDs (SK6812), simpler fiber-optic placement, a more powerful single driver board and easier mounting.
 
-## The Zero : 
-The Teensy Reactor board was replaced with a "Reactor Zero", based on the Arduino Zero design with an Atmel SAMD21. My own horrible firmware was eventually replaced with Neil Hutchison's great work.
+## Enter The Zero : 
+The Teensy Reactor board was replaced with a "Reactor Zero", based on the Arduino Zero design with an Atmel SAMD21. My own horrible firmware was eventually replaced with [Neil Hutchison's great work](https://github.com/nhutchison/LogicEngine).
 
-## Imahara Edition :
-The rear LED board was updated to squeeze in more LEDs. Working with Philip Wise, we worked out a way for the rear assembly to work with his curved rear logic assembly as an extra option.
+The Reactor Zero went through a few minor design changes through its lifespan. Voltage-dividing resistors were added to the serial Rx pins, to make it 5V tolerant and simpler to receive serial commands  from a Marcduino. I also offered a little adapter board to add these resistors to older boards.
 
-## WReactor32 :
-Chip shortages made the Reactor Zero impossible to make, but ESP32 modules seemed unaffected, so we pivoted to using an off-the-shelf ESP32 board (a Lolin D32 Pro). Firmware was written by Skelmir, and wifi fanciness was introduced.
+## The DMX Rabbit Hole :
+Sometime around autumn 2017 I was requested to supply lighting systems for a more industrial application. Not many ended up going out in the real world, but this was an interesting few months. All boards were conformal coated for weather resistance, and I did a little test by submerging running boards into water for a few hours.
+
+## Imahara Edition : [Late 2020](https://astromech.net/forums/showthread.php?30271&p=536269#post536269)
+Not much changed for a long time. Then rear LED board was updated to squeeze in more LEDs, to be more screen accurate. Working with Philip Wise, we also worked out a way for the rear assembly to work with his curved rear logic assembly as an extra option. For prototyping, I converted a 3D printer into a pick-and-place machine to help with the monotonous job of placing all those LEDs (ironically it would have been much faster for me to place them manually than develop this monster, but it was a fun sidetrack).
+
+Front assembly and driver board stayed the same. Due to these little LEDs requiring a Clock pin as well as Data, connecting to the Reactor Zero board took a little finagling of the cable, but it worked nicely.
+
+## WReactor32 : [October 2021](https://astromech.net/forums/showthread.php?40649-RSeries-Logic-Engine-dome-lighting-kit-250-(Jan-2021)-Open&p=551816#post551816)
+Chip shortages made the Reactor Zero impossible to make, but ESP32 modules seemed unaffected, so we pivoted to using an off-the-shelf ESP32 board (a Lolin D32 Pro). Firmware was [written by Skelmir](https://github.com/reeltwo/WLogicEngine32), and wifi fanciness was introduced.
 
 
