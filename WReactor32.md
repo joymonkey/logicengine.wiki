@@ -42,9 +42,9 @@ WReactor32 boards labeled "2022-03-15" include an unfortunate design error, whic
 One fix for this is to use a logic-level adapter/shifter that will drop the incoming 5V logic signal down to a safe 3.3V level, before it hits the RX pin of either Serial1 or Serial2.
 
 Another fix is to correct the voltage dividers on the WReactor32 board itself with a little SMD rework. This is not for the faint of heart, but if you are familiar and comfortable with SMD rework it might not be so bad. The offending circuitry is under the Lolin D32 Pro board, so remove it from the WReactor32 and you should see two groups of 3 resistors; R7-9 (Serial1/GPIO34) and R10-12 (Serial2/GPIO13). To rework this circuit for Serial1 you would...
-* With the Lolin D32 Pro removed, apply 5V to Serial1 RX and measure voltage at 34. It should read 5V
-* Remove R7 and R8 (these are 100K 0402)
-* Cut the trace going from R7 to R9
+* With the Lolin D32 Pro removed, apply 5V to Serial1 RX and measure voltage at 34. It should read 5V ([photo](https://github.com/joymonkey/logicengine/blob/master/wreactor32_rework/rework1.jpg))
+* Remove R7 and R8 (these are 100K 0402) ([photo](https://github.com/joymonkey/logicengine/blob/master/wreactor32_rework/rework2.jpg))
+* Cut the trace going from R7 to R9 ([photo](https://github.com/joymonkey/logicengine/blob/master/wreactor32_rework/rework3.jpg))
 * Place a 51K resistor (0805 size is ideal, an 0603 can also work), bridging R7 and R9
-* Place a small jumper wire going from R9 to the R8 pad closest to the "34" label
-* To test your work, apply 5V to Serial1 RX and measure voltage at 34. It should now read around 3.3V
+* Place a small jumper wire going from R9 to the R8 pad closest to the "34" label ([photo](https://github.com/joymonkey/logicengine/blob/master/wreactor32_rework/rework4.jpg))
+* To test your work, apply 5V to Serial1 RX and measure voltage at 34. It should now read around 3.3V ([photo](https://github.com/joymonkey/logicengine/blob/master/wreactor32_rework/rework5.jpg))
