@@ -36,15 +36,3 @@ To do an OTA update, connect to the board as described above in the 'Web Interfa
 The Arduino IDE can also be used to customize, compile and upload new firmware to the board via USB. In some cases IO0 pin will need to be connected to GND to put it into  upload mode. IO0 is also known as Serial2 TX on our WReactor32 board.
 
 Skelmir's firmware source can be found [here](https://github.com/reeltwo/WLogicEngine32). You will also need the [FastLED library](https://github.com/FastLED/FastLED/releases), and Skelmir's ReelTwo library from [here](https://github.com/reeltwo/Reeltwo). From the Arduino IDE, you'll need to add the official ESP32 boards json in Preferences [(link)](https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html) (don't choose the latest version as it may have problems with the FastLED library, version 1.0.6 of the EPS32 Boards is known to be good), then under Tools->Board you'll want to choose ESP32/Lolin D32 Pro, and change PSRAM to enabled.
-## Serial Issues & Rework
-WReactor32 boards labeled "2022-03-15" include an unfortunate design error, which may allow incoming serial signals from 5V devices (such as a Marcduino) to harm the 3.3V logic-level pins of the ESP32. In many cases the ESP32 appears to tolerate this 5V signal, but I have seen some instances where a 5V signal going into Serial1 RX will cause the ESP32 to freeze upon boot-up for 20 seconds, then not recognize incoming RX signals, possibly causing damage to that GPIO pin of the IC itself.
-
-One fix for this is to use a logic-level adapter/shifter that will drop the incoming 5V logic signal down to a safe 3.3V level, before it hits the RX pin of either Serial1 or Serial2.
-
-Another fix is to correct the voltage dividers on the WReactor32 board itself with a little SMD rework. This is not for the faint of heart, but if you are familiar and comfortable with SMD rework it might not be so bad. The offending circuitry is under the Lolin D32 Pro board, so remove it from the WReactor32 and you should see two groups of 3 resistors; R7-9 (Serial1/GPIO34) and R10-12 (Serial2/GPIO13). To rework this circuit for Serial1 you would...
-* With the Lolin D32 Pro removed, apply 5V to Serial1 RX and measure voltage at 34. It should read 5V ([photo](https://github.com/joymonkey/logicengine/blob/master/wreactor32_rework/rework1.jpg))
-* Remove R7 and R8 (these are 100K 0402) ([photo](https://github.com/joymonkey/logicengine/blob/master/wreactor32_rework/rework2.jpg))
-* Cut the trace going from R7 to R9 ([photo](https://github.com/joymonkey/logicengine/blob/master/wreactor32_rework/rework3.jpg))
-* Place a 51K resistor (0805 size is ideal, an 0603 can also work), bridging R7 and R9
-* Place a small jumper wire going from R9 to the R8 pad closest to the "34" label ([photo](https://github.com/joymonkey/logicengine/blob/master/wreactor32_rework/rework4.jpg))
-* To test your work, apply 5V to Serial1 RX and measure voltage at 34. It should now read around 3.3V ([photo](https://github.com/joymonkey/logicengine/blob/master/wreactor32_rework/rework5.jpg))
