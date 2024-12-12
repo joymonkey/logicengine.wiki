@@ -58,4 +58,8 @@ Chip shortages made the Reactor Zero impossible to make, but ESP32 modules seeme
 
 <img src="https://github.com/joymonkey/logicengine/blob/master/docs/img/WREACTOR32-PCB.png?raw=true" width="420">
 
+The Wreactor32 was revised slightly in 2024, to be more manufacturing friendly. The board is essentially the same, but has some additional IO pins broken out, has a larger trimpot that is easier to turn by hand, no longer relies on the Lolin D32 Pro board, and has a USB-C connector that can supply moar powah.
 
+## RGBW Front LED Boards : [December 2024](https://astromech.net/forums/showthread.php?40649-RSeries-Logic-Engine-dome-lighting-kit-250-(Jan-2021)-Open&p=590872#post590872)
+
+The front LED boards were revised to use RGBW LEDs instead of RGB, allowing for a slightly more accurate emulation of the original trilogy color wheel. I actually designed these boards before DroidCon 2023, but only just got around to writing firmware to make them do their thing.
